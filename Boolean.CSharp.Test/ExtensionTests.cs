@@ -88,7 +88,7 @@ namespace Boolean.CSharp.Test
             Extension extension = new Extension();
 
             string result = extension.multiply(source, 3);
-
+            
             Assert.IsTrue("Hello,Hello,Hello" == result);
         }
         [Test]
