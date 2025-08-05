@@ -11,5 +11,11 @@ namespace Boolean.CSharp.Main.Misc
         private int _wheelCount;
 
         public int WheelCount { get; set; }
+
+        public Bicycle(int wheelCount)
+        {
+            _wheelCount = wheelCount;
+            WheelCount = wheelCount;
+        }
     }
 }
