@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using static System.Net.Mime.MediaTypeNames;
 
 namespace Boolean.CSharp.Main.Misc
 {
@@ -10,6 +11,14 @@ namespace Boolean.CSharp.Main.Misc
     {
         private int _wheelCount;
 
-        public int WheelCount { get; set; }
+        public Bicycle(int wheelcount) 
+        {
+            _wheelCount = wheelcount;
+        }
+        public int WheelCount 
+        { 
+            get => _wheelCount; 
+            set => _wheelCount = value; 
+        }
     }
 }
