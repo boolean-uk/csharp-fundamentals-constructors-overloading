@@ -89,6 +89,8 @@ namespace Boolean.CSharp.Test
 
             string result = extension.multiply(source, 3);
 
+            Console.Write(result);
+
             Assert.IsTrue("Hello,Hello,Hello" == result);
         }
         [Test]
@@ -102,6 +104,8 @@ namespace Boolean.CSharp.Test
             var result = extension.multiply(source, multiplier);
 
             int[] answer = { 6, 21, 9 };
+
+            Console.Write("Result is " + result);
 
             Assert.IsTrue(result.SequenceEqual(answer));
 
