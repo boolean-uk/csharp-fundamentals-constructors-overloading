@@ -37,6 +37,7 @@ namespace Boolean.CSharp.Main.Misc
         public int CC
         {
             get { return _cc; }
+            set { _cc = value; }
         }
     }
 }
