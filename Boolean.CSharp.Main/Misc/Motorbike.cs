@@ -13,7 +13,7 @@ namespace Boolean.CSharp.Main.Misc
         private string _model;
         private int _cc = 0;
 
-        public Motorbike()
+        public Motorbike(int cc)
         {
             _cc = 373;
             _make = string.Empty;
@@ -24,6 +24,7 @@ namespace Boolean.CSharp.Main.Misc
         {
             _make = Make;
             _model = Model;
+            _cc = 373;
         }
 
         public string Make
