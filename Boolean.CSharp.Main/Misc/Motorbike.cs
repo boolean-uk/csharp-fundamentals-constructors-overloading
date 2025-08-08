@@ -24,6 +24,7 @@ namespace Boolean.CSharp.Main.Misc
         {
             _make = Make;
             _model = Model;
+            _cc = 373;
         }
 
         public string Make
